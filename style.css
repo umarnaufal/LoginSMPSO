@@ -1,0 +1,219 @@
+/* ===========================================
+   CSS KUSTOM – Bootstrap Registration Project
+   Untuk SMP yang belajar Bootstrap 5.3
+   =========================================== */
+
+/* Import font Inter dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+/* =====================
+   BASE / GLOBAL
+   ===================== */
+body {
+  /* Pilih font, contoh: 'Inter', 'Arial', atau 'Verdana' */
+  font-family: [Isi Nama Font], sans-serif;
+
+  /* Pilih warna latar belakang halaman */
+  background-color: [Isi Warna Latar];
+
+  /* Pilih warna teks utama */
+  color: [Isi Warna Teks];
+
+  /* Atur tinggi minimum halaman agar penuh layar */
+  min-height: 100vh;
+}
+
+/* =====================
+   NAVBAR
+   ===================== */
+#mainNav {
+  /* Warna latar belakang navbar (bisa gradient atau solid) */
+  background: [Isi Warna Navbar];
+
+  /* Jarak dalam navbar (atas-bawah) */
+  padding: [Isi Padding];
+
+  /* Efek bayangan di bawah navbar */
+  box-shadow: [Isi Bayangan];
+}
+
+.navbar-brand {
+  /* Ukuran huruf brand/logo */
+  font-size: [Isi Ukuran Font];
+
+  /* Jarak antar huruf */
+  letter-spacing: [Isi Jarak Huruf];
+}
+
+/* =====================
+   HERO SECTION
+   ===================== */
+.hero-section {
+  /* Warna/gradient latar belakang hero */
+  background: [Isi Warna Hero];
+
+  /* Jarak dalam hero section */
+  padding: [Isi Padding Hero];
+
+  /* Efek bayangan pada teks */
+  text-shadow: [Isi Bayangan Teks];
+}
+
+/* =====================
+   CARD FORM
+   ===================== */
+.form-card {
+  /* Garis tepi card */
+  border: [Isi Border];
+
+  /* Sudut melengkung card */
+  border-radius: [Isi Radius];
+
+  /* Warna latar belakang card */
+  background: [Isi Warna Card];
+
+  /* Efek bayangan card */
+  box-shadow: [Isi Bayangan Card];
+
+  /* Animasi saat card muncul */
+  animation: [Isi Animasi];
+}
+
+/* Animasi kartu naik dari bawah */
+@keyframes fadeInUp {
+  from {
+    /* Transparansi awal */
+    opacity: [Isi Opacity Awal];
+
+    /* Posisi awal bergeser ke bawah */
+    transform: [Isi Transform Awal];
+  }
+  to {
+    /* Transparansi akhir */
+    opacity: [Isi Opacity Akhir];
+
+    /* Posisi akhir normal */
+    transform: [Isi Transform Akhir];
+  }
+}
+
+/* =====================
+   INPUT & SELECT
+   ===================== */
+.form-control,
+.form-select {
+  /* Sudut melengkung input */
+  border-radius: [Isi Radius Input];
+
+  /* Garis tepi input */
+  border: [Isi Border Input];
+
+  /* Efek halus saat berubah */
+  transition: [Isi Transition];
+}
+
+/* Saat input difokuskan */
+.form-control:focus,
+.form-select:focus {
+  /* Warna garis saat fokus */
+  border-color: [Isi Warna Fokus];
+
+  /* Efek cahaya saat fokus */
+  box-shadow: [Isi Box Shadow Fokus];
+}
+
+/* =====================
+   TOMBOL SUBMIT
+   ===================== */
+.btn-submit {
+  /* Warna/gradient tombol */
+  background: [Isi Warna Tombol];
+
+  /* Garis tepi tombol */
+  border: [Isi Border Tombol];
+
+  /* Sudut melengkung tombol */
+  border-radius: [Isi Radius Tombol];
+
+  /* Jarak antar huruf tombol */
+  letter-spacing: [Isi Jarak Huruf Tombol];
+
+  /* Efek halus saat hover */
+  transition: [Isi Transition Tombol];
+}
+
+.btn-submit:hover {
+  /* Pergeseran tombol saat hover */
+  transform: [Isi Transform Hover];
+
+  /* Bayangan saat hover */
+  box-shadow: [Isi Bayangan Hover];
+
+  /* Warna tombol saat hover */
+  background: [Isi Warna Hover];
+}
+
+.btn-submit:active {
+  /* Posisi tombol saat ditekan */
+  transform: [Isi Transform Active];
+}
+
+/* =====================
+   WELCOME PAGE – ikon besar
+   ===================== */
+.welcome-icon {
+  /* Ukuran ikon besar */
+  font-size: [Isi Ukuran Ikon];
+
+  /* Animasi ikon */
+  animation: [Isi Animasi Ikon];
+}
+
+@keyframes bounce {
+  from { 
+    /* Posisi awal ikon */
+    transform: [Isi Transform Awal];
+  }
+  to   { 
+    /* Posisi akhir ikon */
+    transform: [Isi Transform Akhir];
+  }
+}
+
+/* =====================
+   DETAIL ROW
+   ===================== */
+.detail-row {
+  /* Garis tepi detail row */
+  border: [Isi Border Detail];
+
+  /* Efek halus saat hover */
+  transition: [Isi Transition Detail];
+}
+
+.detail-row:hover {
+  /* Warna latar saat hover */
+  background: [Isi Warna Hover Detail];
+}
+
+.detail-icon {
+  /* Lebar ikon */
+  width: [Isi Lebar Ikon];
+
+  /* Posisi teks/ikon */
+  text-align: [Isi Posisi Ikon];
+
+  /* Pengaturan fleksibel */
+  flex-shrink: [Isi Flex Shrink];
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+footer {
+  /* Garis atas footer */
+  border-top: [Isi Border Footer];
+
+  /* Warna latar belakang footer */
+  background: [Isi Warna Footer];
+}
